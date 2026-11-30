@@ -32,7 +32,7 @@
 } */
 
 /* ! ABSOLUTE */
-#parent {
+/* #parent {
   height: 600px;
   width: 700px;
   border: 5px solid black;
@@ -57,4 +57,61 @@ div {
 
 #three {
   background-color: blue;
+} */
+
+/* ! FIXED */
+/* #fixed{
+  height: 200px;
+  width: 200px;
+  background-color: purple;
+  border: 5px solid black;
+  position: fixed;
+  top: 200px;
+  left: 600px;
+}
+p{
+  font-size: 100px;
+} */
+
+/* !STICKY */
+/* section{
+  border: 10px solid black;
+  height: 1000px;
+}
+#first{
+  background-color: lightcoral;
+}
+#second{
+  background-color: lightblue;
+}
+nav{
+  height: 100px;
+  background-color: yellow;
+  position: sticky;
+  top: 50px;
+}
+p{
+  font-size: 100px;
+} */
+
+/* ! Z-INDEX */
+div{
+  height: 200px;
+  width: 200px;
+  border: 5px solid black;
+}
+#one{
+  background-color: red;
+  position: absolute;
+  z-index: 10;
+}
+#two{
+  background-color: green;
+  position: absolute;
+  z-index: 10;
+}
+#three{
+  background-color:blue;
+  position: absolute;
+  z-index: 10;
 }
