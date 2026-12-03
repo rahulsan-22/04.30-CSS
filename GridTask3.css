@@ -1,0 +1,34 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#parent{
+  height: 100vh;
+  padding: 20px;
+  display: grid;
+  grid-template-rows: 1fr 3fr 1fr;
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 20px;
+}
+div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  border-radius: 20px;
+}
+.same{
+  background-color: lightblue;
+  grid-column: 1/4;
+}
+#yeradu{
+  background-color: lightgreen;
+}
+#mooru{
+  background-color: lightsalmon;
+}
+#nalku{
+  background-color: lightpink;
+}
