@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* !Example 1: */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+h1 {
+  animation-name: heart;
+  animation-duration:3s;
+  animation-delay: 1s;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-direction: reverse;
+  animation-direction: alternate;
+  animation-direction: alternate-reverse;
+  animation: gundekayi 2s 100ms ease infinite alternate;
+}
+
+@keyframes gundekayi {
+  from {
+    transform: scale(0.2) rotate(0deg);
+  }
+  to {
+    transform: scale(20) rotate(360deg);
+  }
+}
