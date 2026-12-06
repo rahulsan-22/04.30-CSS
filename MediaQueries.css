@@ -1,0 +1,35 @@
+@media (min-width: 1400px) {
+  body {
+    background-color: lightblue;
+  }
+
+  h1 {
+    font-size: 4rem;
+    color: white;
+    background-color: red;
+  }
+
+  p {
+    font-size: 3rem;
+    color: yellow;
+    background-color: green;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1400px) {
+  body {
+    background-color: lightcoral;
+  }
+
+  h1 {
+    font-size: 3rem;
+    color: white;
+    background-color: blue;
+  }
+
+  p {
+    font-size: 2rem;
+    color: yellow;
+    background-color: deeppink;
+  }
+}
